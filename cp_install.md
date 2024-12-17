@@ -206,7 +206,7 @@ PRIVATE_NETWORK_NAME=private
 ### OneCAPI
 
 ```shell
-kustomize build kustomize/default/ | (export `cat .env` && envsubst) | kubectl apply -f-
+kustomize build kustomize/base/ | (export `cat .env` && envsubst) | kubectl apply -f-
 ```
 
 ### OneKE
