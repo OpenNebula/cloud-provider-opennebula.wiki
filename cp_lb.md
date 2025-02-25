@@ -1,4 +1,4 @@
-# LoadBalancer Service
+# LoadBalancer Services
 
 This section describes the support for LoadBalancer Services. A LoadBalancer (LB) provides external access to Kubernetes services. The Kubernetes Cloud Provider Interface for OpenNebula implements this by deploying a properly configured VirtualRouter (VR) VM, enhancing scalability and optimizing traffic flow.
 
